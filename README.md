@@ -9,6 +9,12 @@ This project analyses sales performance using Microsoft Excel to identify revenu
 ![Sales Analytics Dashboard](sales-analytics-dashboard.png)
 
 
+## Excel Project File
+
+[Download Project 1 Sales Dataset (.xlsx)](Project%201%20Sales%20Dataset.xlsx)
+
+The workbook includes the raw data, cleaned data, analysis-ready dataset, Excel dashboard and key business insights.
+
 ## Tools Used
 
 - **Microsoft Excel** — data analysis and dashboard development
